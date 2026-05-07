@@ -1,0 +1,6 @@
+# local runtime artifacts
+.autoload-test/
+.data/
+autoload/plug.vim
+plugged/
+*.log

@@ -1,0 +1,4 @@
+include ~/.config/zathura/zathurarc
+
+set dbus-service true
+set dbus-raise-window false
